@@ -89,7 +89,9 @@ Add `--single-file` to put the photos inside `index.html`, for anywhere that tak
 
 ## It learns what you like
 
-Keep a `traveler-profile.md` next to your trip folders: how you travel, what you go for, what you skip. Claude reads it, and the places from your earlier trips, before it recommends anything, and adds to it after each trip (what you loved, what was not worth it). The second trip's guide is better than the first. The profile is private and never printed on the page. Format: [`references/traveler-profile.md`](skills/trip-field-guide/references/traveler-profile.md).
+Keep a `traveler-profile.md` next to your trip folders: how you travel, what you love and skip, the languages you speak, which passports you hold, who you travel with and what they are into, and where you have already been. Claude reads it, and the places from your earlier trips, before it plans anything. So it skips what you have done, picks more of what you loved, marks the spots that suit one friend, and checks entry rules for the passports in the group. After each trip it adds what you loved and what was not worth it, so the next guide starts from there.
+
+The profile is private and never printed on the page. Keep passport numbers and other secrets out of it; the countries are enough. Format: [`references/traveler-profile.md`](skills/trip-field-guide/references/traveler-profile.md).
 
 ## Sharing the page
 

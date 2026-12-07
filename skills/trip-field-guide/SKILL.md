@@ -18,12 +18,16 @@ Write the plan loosely: a few lines per day ("Late AM", "Aft", "Eve"), never an 
 
 ## The traveler's profile
 
-Recommendations are only good when they fit the person. Keep one `traveler-profile.md` beside the trip folders (one level above them), shared by every trip. Format: `references/traveler-profile.md`.
+A guide is only good when it fits the person. Keep one `traveler-profile.md` beside the trip folders (one level above them), shared by every trip: how they travel, what they love and skip, their languages, which passports they hold, who they travel with and what those people like, where they have been, and what past trips taught them. Format and what each part changes: `references/traveler-profile.md`.
 
-- **Before writing or changing `places.yaml` or `Recommendations.md`**, read the profile and the `places.yaml` of earlier trip folders. Pick and rank places for this traveler: what they loved before, what they skip, how they like their days. Do not repeat a kind of place they said was not worth it.
-- **No profile yet.** Ask three or four short questions (what a great day looks like, food, nights out, what they skip), write the file, and say where it is.
-- **After a trip, or when the traveler tells you how something went**, add to the profile: what they went to and loved, what disappointed, what they would do differently. The private copy's "Went here" list is the record of where they actually went; ask for it. Add lessons, never delete the traveler's own lines.
-- The profile is private. Nothing from it is printed on any copy of the page.
+- **Before writing or changing a trip**, read the profile and the `places.yaml` of earlier trip folders. Then:
+  - pick and rank places for this traveler, and leave out what they have already done unless they ask for it again;
+  - shape the days to their rhythm (late starts, how much per day);
+  - mark places that suit one companion or sub-group with `crew`, and make sure food works for everyone coming;
+  - for each traveler and each country, look up the current entry rules for the passports they hold (official sources, never memory), say which passport to use, and put anything to arrange (visa, travel authorization, passport validity) on the to-do list with a date.
+- **No profile yet.** Ask four or five short questions (what a great day looks like, food, nights out, what they skip, who is coming and which passports), write the file, and say where it is.
+- **After a trip, or when the traveler tells you how something went**, add to the profile: where they went, what they loved, what disappointed, what they would do differently. The private copy's "Went here" list is the record of where they actually went; ask for it. Add lines, never delete the traveler's own.
+- The profile is private. Nothing from it is printed on any copy of the page, and it never holds passport numbers or other secrets.
 
 ## Inputs
 
