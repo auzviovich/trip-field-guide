@@ -4,14 +4,14 @@ A Claude skill that turns a trip's plan into one page for your phone: the day-by
 
 You keep the trip in a few plain text files. Claude writes and edits them with you, then runs one script that builds the page. The script holds no trip facts, so the page is only ever as right as the files, and fixing the page means fixing a file.
 
-**Demo:** <!-- DEMO-LINK: add the public demo link here --> _link to come_
+**Demo:** [a sample guide for two weeks in Sicily and the Greek islands](https://claude.ai/artifact/C74wBHegAxua2Y5Nh929xr)
 
 ## Try it in two minutes
 
 You need [uv](https://docs.astral.sh/uv/) (or Python 3.10+ with PyYAML).
 
 ```bash
-git clone https://github.com/OWNER/trip-field-guide.git
+git clone https://github.com/auzviovich/trip-field-guide.git
 cd trip-field-guide
 uv run skills/trip-field-guide/scripts/field_guide.py examples/portugal-2027
 open examples/portugal-2027/field-guide/index.html      # macOS; on Linux use xdg-open
@@ -33,7 +33,7 @@ python3 skills/trip-field-guide/scripts/field_guide.py examples/portugal-2027
 As a plugin:
 
 ```
-/plugin marketplace add OWNER/trip-field-guide
+/plugin marketplace add auzviovich/trip-field-guide
 /plugin install trip-field-guide@trip-field-guide
 ```
 
