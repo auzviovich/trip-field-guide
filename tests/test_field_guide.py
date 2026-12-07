@@ -248,6 +248,21 @@ class SingleFileTests(unittest.TestCase):
             self.assertIn('src="data:image/jpeg;base64,/9j/2Q=="', one)
 
 
+class BringHomeTests(unittest.TestCase):
+    """A city's "What to Bring Home" bullets get their own fold; without the section there is none."""
+
+    RECS = "Test Trip\n\n# LISBON\n\n### ☕ Must Try Here\n\n- **Custard tart**\n\n### 🛍️ What to Bring Home\n\n- **Tinned fish** from an old shop\n"
+
+    def test_fold_only_when_the_section_exists(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            _, without = build(make_trip(tmp), "private")
+        with tempfile.TemporaryDirectory() as tmp:
+            _, page = build(make_trip(tmp, extra={"Recommendations.md": self.RECS}), "family")
+        self.assertNotIn("What to bring home", without)
+        self.assertIn("What to bring home", page)
+        self.assertIn("<strong>Tinned fish</strong> from an old shop", page)
+
+
 if __name__ == "__main__":
     unittest.main()
 

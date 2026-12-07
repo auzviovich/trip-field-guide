@@ -51,7 +51,7 @@ LABELCLASS = {"sea": "sealbl", "sea-small": "sealbl sm", "area": "arealbl"}
 FILTERS = {"bars": "Bars", "sights": "Sights"}
 
 def parse_recs(path, cities, fix=lambda t: t):
-    """Recommendations.md -> {city_key: {history, musttry[], tips[], night(html), excursions[rows]}}
+    """Recommendations.md -> {city_key: {history, musttry[], bring[], tips[], night(html), excursions[rows]}}
     A city takes the block whose heading names it; only when the counts match do the rest pair up in order."""
     out = {}
     if not os.path.exists(path): return out
@@ -74,7 +74,7 @@ def parse_recs(path, cities, fix=lambda t: t):
             return ""
         bullets = lambda t: [l[2:].strip() for l in t.split("\n") if l.startswith("- ")]
         ex = [[x.strip() for x in l.strip("|").split("|")] for l in sec("Excursions").split("\n") if l.startswith("|") and not l.startswith("|---") and "Destination" not in l]
-        out[c["key"]] = dict(history=sec("Quick History"), musttry=bullets(sec("Must Try")), tips=bullets(sec("Local Tips")),
+        out[c["key"]] = dict(history=sec("Quick History"), musttry=bullets(sec("Must Try")), bring=bullets(sec("Bring Home")), tips=bullets(sec("Local Tips")),
                              night=[p for p in sec("Nightlife").split("\n\n") if p.strip()], excursions=ex)
     return out
 
@@ -247,7 +247,7 @@ def build(folder, audience="private", single=False):
     if demo:
         keep = lambda t: t.lstrip().startswith("|") or not any(w.search(t.lower()) for w in drops)
         for rc_ in recs.values():
-            for k_ in ("musttry", "tips", "night"): rc_[k_] = [t for t in rc_[k_] if keep(t)]
+            for k_ in ("musttry", "bring", "tips", "night"): rc_[k_] = [t for t in rc_[k_] if keep(t)]
             rc_["excursions"] = [r for r in rc_["excursions"] if keep(" ".join(r))]
     walks = {w["id"]: w for w in places.get("walks", [])}; reg = g.get("regions") or {}
     rget = lambda k, f, default="": (reg.get(k) or {}).get(f, default)
@@ -381,6 +381,7 @@ def build(folder, audience="private", single=False):
                          + f'<a class="maplink" href="{gmaps(p["name"], cname, c["country"])}" target="_blank" rel="noopener">Open in Maps ↗</a></article>')
         hist = f'<p class="history">{md(rc.get("history",""))}</p>' if rc.get("history") else ""
         must = '<ul class="dots">' + "".join(f"<li>{md(m_)}</li>" for m_ in rc.get("musttry", [])) + "</ul>" if rc.get("musttry") else ""
+        bring = '<ul class="dots">' + "".join(f"<li>{md(m_)}</li>" for m_ in rc.get("bring", [])) + "</ul>" if rc.get("bring") else ""
         tips = '<ul class="dots">' + "".join(f"<li>{md(m_)}</li>" for m_ in rc.get("tips", [])) + "</ul>" if rc.get("tips") else ""
         exc = ""
         if rc.get("excursions"):
@@ -393,7 +394,7 @@ def build(folder, audience="private", single=False):
         fb += [("star", "★ Mine")] + ([] if fam else [("went", "Went")])
         fbar = "".join('<button type="button"' + (' class="on"' if a == "must" else "") + f' data-pf="{E(a)}">{E(b_)}</button>' for a, b_ in fb)
         csec.append(f'<section class="city c-{c["color"]}" id="c-{slug(c["label"])}" data-city="{ci}" data-leg="{c["leg"]}"><div class="cityhead">{img(c["photo"], "cityphoto", c["label"])}<div class="cityhead-txt"><p class="eyebrow">{E(c["nights"])}</p><h2>{E(c["label"])}</h2><p class="tagline">{E(c["tagline"])}</p></div></div>'
-                    f'{facts}{fold("Brief history", hist)}{fold("Must try here", must)}{fold("Local tips", tips)}{fold("Excursions and day trips", exc)}'
+                    f'{facts}{fold("Brief history", hist)}{fold("Must try here", must)}{fold("What to bring home", bring)}{fold("Local tips", tips)}{fold("Excursions and day trips", exc)}'
                     '<div class="filterbar" role="group" aria-label="Filter places">' + fbar + '<span class="count mono"></span></div>'
                     f'<div class="places">{"".join(cards)}</div><p class="empty muted" hidden>Nothing here yet.</p></section>')
     citytabs = "".join(f'<button type="button" class="c-{c["color"]}" data-citytab="{i}" data-leg="{c["leg"]}">{E(c["cname"])}</button>' for i, c in enumerate(allc))

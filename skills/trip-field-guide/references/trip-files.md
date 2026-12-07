@@ -115,6 +115,9 @@ Four to six sentences that make what you will see land.
 ### ☕ Must Try Here
 - **Pastel de nata** — warm, with cinnamon.
 
+### 🛍️ What to Bring Home
+- **Tinned fish** — from an old conserveira, not the airport.
+
 ### 🗺️ Excursions & Day Trips
 | Priority | Destination | Distance | Description | How to Get There |
 |---|---|---|---|---|
@@ -126,6 +129,8 @@ Four to six sentences that make what you will see land.
 ### 🌙 Nightlife & Bars
 A paragraph per district or kind of night. Paragraphs are separated by a blank line.
 ```
+
+"What to Bring Home" is the shopping frame: what this place makes or sells that is worth carrying back (a craft, a food, a kind of shop such as secondhand markets), with a word on where to buy it and what to avoid. Name specific shops in `places.yaml` with `cat: Shopping`. Leave the section out and the fold is not shown.
 
 Places themselves come from `places.yaml`; other tables in this file are not shown.
 

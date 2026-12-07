@@ -29,6 +29,11 @@ Plain Markdown, short lines. Every section is optional; start with a few lines a
 - Early wake-ups, unless a flight or a once-a-trip experience forces one.
 - Bus tours, tourist traps, anything with a queue over 30 minutes.
 
+## What I bring home
+- Style: plain, natural fabrics; linen and leather over logos. Secondhand and vintage before new.
+- Food that travels: olive oil, honey, tinned fish, one bottle.
+- Never: airport shops, fridge magnets.
+
 ## Languages
 - Portuguese (native), English (fluent), Spanish (gets by).
 
@@ -73,6 +78,7 @@ Plain Markdown, short lines. Every section is optional; start with a few lines a
 | Section | What it changes |
 |---|---|
 | How I travel, What I love, What I skip | Which places are picked, how they are ranked, how full a day is, when things start |
+| What I bring home | The "What to bring home" picks for each city, and which shops and markets go on the list |
 | Languages | Where a phrase list is worth adding, and where the traveler can go off the tourist track without one |
 | Passports | Which one to enter on, and what each traveler needs before the trip (visa, e-visa, travel authorization), checked against current official sources and added to the to-do list |
 | Logistics | Arrival and departure plans, the kind of stay to suggest, the price level of the picks |

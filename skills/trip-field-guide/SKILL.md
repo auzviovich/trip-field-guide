@@ -18,7 +18,7 @@ Write the plan loosely: a few lines per day ("Late AM", "Aft", "Eve"), never an 
 
 ## The traveler's profile
 
-A guide is only good when it fits the person. Keep one `traveler-profile.md` beside the trip folders (one level above them), shared by every trip: how they travel, what they love and skip, their languages, which passports they hold, who they travel with and what those people like, where they have been, and what past trips taught them. Format and what each part changes: `references/traveler-profile.md`.
+A guide is only good when it fits the person. Keep one `traveler-profile.md` beside the trip folders (one level above them), shared by every trip: how they travel, what they love and skip, what they like to bring home, their languages, which passports they hold, who they travel with and what those people like, where they have been, and what past trips taught them. Format and what each part changes: `references/traveler-profile.md`.
 
 - **Before writing or changing a trip**, read the profile and the `places.yaml` of earlier trip folders. Then:
   - pick and rank places for this traveler, and leave out what they have already done unless they ask for it again;
@@ -106,6 +106,7 @@ Safe defaults. The traveler's own preferences win.
 - Practical tips and packing are tiles, not fold-downs. Fold away only long reading (history, excursions, day details).
 - Write recommendations for the whole group. Mark the few that are for a sub-group with `crew`.
 - Every city gets food picks, including one-night stops.
+- Every city where the traveler sleeps gets a short "What to bring home" list: what the place is known for making or selling, matched to the profile (their style, what they collect, food that travels), with where to buy it and what to avoid.
 - Each place links to Google Maps, so people can save it to their own lists.
 - Only list places you are confident exist, and do not invent opening hours. Say when something needs checking.
 

@@ -24,6 +24,13 @@ Lisbon is one of the oldest cities in western Europe, a trading port long before
 - **Petiscos**: Portugal's small plates. Order four or five for the table and keep going.
 - **Fado**: the city's music, sung in small rooms in Alfama and Bairro Alto. People stop talking when the singer starts.
 
+### 🛍️ What to Bring Home
+
+- **Tinned fish**: sardines, mackerel and tuna in tins pretty enough to give away. Buy at an old conserveira, not the airport.
+- **Cork**: wallets, coasters and bags from the cork oak forests south of the city. Light, and it lasts.
+- **Tiles, new ones**: buy from a workshop that makes them. Old tiles sold loose at flea markets are often prised off buildings.
+- **Ginjinha**: a small bottle of the sour-cherry liqueur travels well.
+
 ### 🍝 Food & Drink
 
 | Priority | Place | What/Why | Cost (local) | Cost (USD) | Link |
@@ -90,6 +97,13 @@ Porto gave the country its name: the Roman settlement at the river mouth was Por
 - **Bolinhos de bacalhau**: salt-cod fritters, best plain and hot from a counter.
 - **Douro reds**: the same valley that makes port also makes very good table wine.
 - **Caldo verde**: potato and kale soup with a slice of chouriço. Simple and on every menu.
+
+### 🛍️ What to Bring Home
+
+- **Port**: a 10- or 20-year tawny from a cellar you tasted at. It keeps for weeks once open, unlike vintage port.
+- **Soap and paper goods**: the old Porto soap makers still wrap bars in their early-1900s labels.
+- **Filigree**: fine gold or silver wirework from the north, in the jewellers around Rua das Flores.
+- **Olive oil from the Douro**: small producers, sold in the wine shops beside the port.
 
 ### 🍝 Food & Drink
 

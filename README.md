@@ -71,7 +71,7 @@ The script needs PyYAML. If Claude's sandbox does not have it, Claude installs i
 |---|---|
 | Plan | A calendar and one card per day: a loose plan, where to eat, what is booked, the night out |
 | Map | The route across the trip, and self-guided walks with numbered stops and a "walk here" link for each |
-| Places | Food, sights and bars by city, with filters, a shortlist and a Google Maps link on every place |
+| Places | Food, sights and bars by city, with filters, a shortlist and a Google Maps link on every place. Each city also has its history, what to try, what to bring home, local tips and day trips |
 | Going out | Each night rated, so the group can see which ones are worth saving energy for |
 | Bookings | Flights, transfers and stays |
 | Money | Add a cost in any currency, say who paid and who it was for, and see the fewest payments that settle everyone |

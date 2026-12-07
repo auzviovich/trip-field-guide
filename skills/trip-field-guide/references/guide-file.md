@@ -217,6 +217,7 @@ guides:                           # per stop key: what Recommendations.md gives 
     tagline: "Dinner at ten and nobody in a hurry."
     history: "A short paragraph."
     musttry: ["**Churros** with thick chocolate."]
+    bring: ["**Saffron** from La Mancha, in a tin."]   # the "What to bring home" fold
     tips: ["Museums are free in the last two hours."]
 places:                           # same shape as places.yaml places; `city` is a stop key
   - {city: "ES Madrid", name: "Example Museum", cat: "History & Culture", pri: red, local: "€15", desc: "Why it is worth it."}
