@@ -16,6 +16,15 @@ The script holds no trip facts. Everything on the page comes from files in the t
 
 Write the plan loosely: a few lines per day ("Late AM", "Aft", "Eve"), never an hour-by-hour schedule. Times appear only for real logistics such as a flight, a ferry or a booked table.
 
+## The traveler's profile
+
+Recommendations are only good when they fit the person. Keep one `traveler-profile.md` beside the trip folders (one level above them), shared by every trip. Format: `references/traveler-profile.md`.
+
+- **Before writing or changing `places.yaml` or `Recommendations.md`**, read the profile and the `places.yaml` of earlier trip folders. Pick and rank places for this traveler: what they loved before, what they skip, how they like their days. Do not repeat a kind of place they said was not worth it.
+- **No profile yet.** Ask three or four short questions (what a great day looks like, food, nights out, what they skip), write the file, and say where it is.
+- **After a trip, or when the traveler tells you how something went**, add to the profile: what they went to and loved, what disappointed, what they would do differently. The private copy's "Went here" list is the record of where they actually went; ask for it. Add lessons, never delete the traveler's own lines.
+- The profile is private. Nothing from it is printed on any copy of the page.
+
 ## Inputs
 
 All in the trip folder.

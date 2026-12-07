@@ -87,6 +87,10 @@ uv run skills/trip-field-guide/scripts/field_guide.py <trip-folder> --audience d
 
 Add `--single-file` to put the photos inside `index.html`, for anywhere that takes one file (a Claude artifact, an e-mail attachment).
 
+## It learns what you like
+
+Keep a `traveler-profile.md` next to your trip folders: how you travel, what you go for, what you skip. Claude reads it, and the places from your earlier trips, before it recommends anything, and adds to it after each trip (what you loved, what was not worth it). The second trip's guide is better than the first. The profile is private and never printed on the page. Format: [`references/traveler-profile.md`](skills/trip-field-guide/references/traveler-profile.md).
+
 ## Sharing the page
 
 The output is a static page: `index.html`, an `img/` folder when the trip has photos, and a `docs/` folder when it lists documents. Open it from disk, put it on any static host, or publish the single-file build as a Claude artifact.
