@@ -1,0 +1,4 @@
+{
+  "PT Lisbon": {"lo": 13, "hi": 22, "lo_min": 10, "hi_max": 28, "wet_pct": 20},
+  "PT Porto": {"lo": 11, "hi": 19, "lo_min": 8, "hi_max": 25, "wet_pct": 35}
+}

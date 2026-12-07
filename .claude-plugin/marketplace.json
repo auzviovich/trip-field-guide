@@ -1,0 +1,11 @@
+{
+  "name": "trip-field-guide",
+  "owner": {"name": "Alex Zviovich"},
+  "plugins": [
+    {
+      "name": "trip-field-guide",
+      "source": "./",
+      "description": "Turn a trip's plan files into one phone-first page: itinerary, walking routes, places, bookings and a shared-costs splitter."
+    }
+  ]
+}

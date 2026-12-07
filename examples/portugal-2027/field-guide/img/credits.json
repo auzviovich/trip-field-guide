@@ -1,0 +1,20 @@
+{
+  "lisbon": {
+    "title": "View of Lisbon from the Miradouro de Santa Luzia",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Lisboa_desde_el_mirador_de_Santa_Luc%C3%ADa,_Portugal,_2022-07-24,_DD_26.jpg"
+  },
+  "belem": {
+    "title": "The Tower of Belém, Lisbon",
+    "artist": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg"
+  },
+  "porto": {
+    "title": "The Dom Luís I Bridge and Porto at blue hour",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puente_de_Don_Luis_I,_Oporto,_Portugal,_2019-06-02,_DD_29-31_HDR.jpg"
+  }
+}

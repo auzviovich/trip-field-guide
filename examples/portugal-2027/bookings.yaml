@@ -1,0 +1,43 @@
+# SAMPLE money file. Every amount, payer and booking here is made up.
+# Split rule: everything is split evenly between the people listed under `beneficiaries`.
+# Dev lands a day late but shares the Lisbon flat for the whole stay, so it is still split four ways.
+# No confirmation numbers on purpose: this folder is public.
+
+bookings:
+  - id: lisbon-stay
+    item: "Casa Exemplo, 4 nights"
+    date: 2027-05-01
+    amount_usd: 1320.00
+    payer: ana
+    beneficiaries: [ana, ben, chloe, dev]
+    status: booked_paid
+  - id: porto-stay
+    item: "Porto Example Guesthouse, 3 nights"
+    date: 2027-05-05
+    amount_usd: 780.00
+    payer: ben
+    beneficiaries: [ana, ben, chloe, dev]
+    status: committed_unpaid
+  - id: train
+    item: "Train Lisbon to Porto, 4 seats"
+    date: 2027-05-05
+    amount_usd: 154.00
+    payer: ana
+    beneficiaries: [ana, ben, chloe, dev]
+    status: booked_paid
+  - id: pena
+    item: "Pena Palace timed entry, 4 tickets"
+    date: 2027-05-03
+    amount_usd: 88.00
+    payer: ben
+    beneficiaries: [ana, ben, chloe, dev]
+    status: booked_paid
+
+pending:                          # booked, but not in the split yet
+  - id: port-tour
+    item: "Port cellar tour and tasting, 4 places"
+    date: 2027-05-06
+    amount_usd: 110.00
+    payer: chloe
+    beneficiaries: [ana, ben, chloe, dev]
+    status: committed_unpaid

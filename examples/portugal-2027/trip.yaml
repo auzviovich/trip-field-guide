@@ -1,0 +1,232 @@
+# SAMPLE TRIP. Everything here is made up: the travelers, the flights, the stays and the bookings.
+# The cities and the places are real. Copy this folder, rename it and replace the contents with your own trip.
+
+trip:
+  name: "Portugal 2027"
+  slug: portugal-2027
+  file_stem: "Portugal Trip 2027"
+  start: 2027-05-01
+  end: 2027-05-08
+  status: "sample"
+  tz: Europe/Lisbon
+  currencies: [EUR]
+  fx: {EUR: 1.10}               # USD per 1 EUR. Lets the money form and the price hints take euros
+  route: "Lisbon → Porto"
+  summary: >
+    A week in Portugal for four friends: four nights in Lisbon with a day out in Sintra,
+    the train north, then three nights in Porto.
+  pace: "Late starts, one anchor a day, long dinners"
+  practical:
+    - {topic: Money, text: "Cards work almost everywhere. Keep a few euros in coins for small cafés, kiosks and the old trams."}
+    - {topic: "Getting around", text: "Both cities are steep. Use the metro and trams for the long hops and walk the rest. A rechargeable transit card saves money over single tickets."}
+    - {topic: Meals, text: "Lunch is around 13:00 and dinner from 20:00. The bread, olives and cheese put on the table are charged only if you eat them."}
+    - {topic: Tipping, text: "Not expected. Rounding up or leaving 5–10% for good service is plenty."}
+    - {topic: Shoes, text: "The patterned pavements are slippery when wet. Bring soles with grip."}
+    - {topic: Pickpockets, text: "Watch pockets on tram 28, in Rossio and on the Ribeira quay. Front pockets and zipped bags."}
+    - {topic: Language, text: "English is widely spoken. 'Bom dia', 'por favor' and 'obrigado' (or 'obrigada') go a long way."}
+
+travelers:
+  - id: ana
+    name: Ana
+    type: confirmed
+    arrive: {date: 2027-05-01, how: "LIS, flight XX 100"}
+    depart: {date: 2027-05-08, how: "OPO, flight XX 201"}
+  - id: ben
+    name: Ben
+    type: confirmed
+    arrive: {date: 2027-05-01, how: "LIS, flight XX 100"}
+    depart: {date: 2027-05-08, how: "OPO, flight XX 201"}
+  - id: chloe
+    name: Chloe
+    type: confirmed
+    arrive: {date: 2027-05-01, how: "LIS, flight XX 100"}
+    depart: {date: 2027-05-08, how: "OPO, flight XX 201"}
+  - id: dev
+    name: Dev
+    type: confirmed
+    arrive: {date: 2027-05-02, how: "LIS, flight XX 102, a day after the others"}
+    depart: {date: 2027-05-08, how: "OPO, flight XX 201"}
+
+legs:
+  - date: 2027-04-30
+    arrive_date: 2027-05-01
+    from: JFK
+    to: LIS
+    depart: "19:30"
+    arrive: "07:30"
+    tz: America/New_York
+    arrive_tz: Europe/Lisbon
+    mode: flight
+    carrier: "XX 100"
+    who: [ana, ben, chloe]
+    status: booked
+    notes: "Overnight. Made-up flight."
+  - date: 2027-05-01
+    arrive_date: 2027-05-02
+    from: JFK
+    to: LIS
+    depart: "19:30"
+    arrive: "07:30"
+    tz: America/New_York
+    arrive_tz: Europe/Lisbon
+    mode: flight
+    carrier: "XX 102"
+    who: [dev]
+    status: booked
+    notes: "Dev follows a day later. Made-up flight."
+  - date: 2027-05-03
+    from: "Lisbon Rossio"
+    to: Sintra
+    mode: train
+    carrier: "Suburban train, about 40 min each way"
+    who: all
+    status: na
+  - date: 2027-05-05
+    from: "Lisbon Santa Apolónia"
+    to: "Porto Campanhã"
+    depart: "10:00"
+    arrive: "13:00"
+    mode: train
+    carrier: "Fast train, reserved seats"
+    who: all
+    status: booked
+    booking: train
+    notes: "Sample times. Check the timetable before you book."
+  - date: 2027-05-08
+    from: OPO
+    to: JFK
+    depart: "12:00"
+    arrive: "15:00"
+    tz: Europe/Lisbon
+    arrive_tz: America/New_York
+    mode: flight
+    carrier: "XX 201"
+    who: all
+    status: booked
+    notes: "Made-up flight."
+
+stays:
+  - id: lisbon
+    city: "Lisbon (Alfama)"
+    short: Lisbon
+    name: "Casa Exemplo"
+    check_in: 2027-05-01
+    check_out: 2027-05-05
+    in_time: "15:00"
+    out_time: "11:00"
+    who: all
+    status: booked
+    booking: lisbon-stay
+    notes: "Made-up flat. Third floor, no lift. Bags can be left from noon."
+  - id: porto
+    city: "Porto (Ribeira)"
+    short: Porto
+    name: "Porto Example Guesthouse"
+    check_in: 2027-05-05
+    check_out: 2027-05-08
+    in_time: "14:00"
+    out_time: "11:00"
+    who: all
+    status: booked
+    booking: porto-stay
+    notes: "Made-up guesthouse. Breakfast included."
+
+days:
+  - date: 2027-05-01
+    title: "Land · Alfama"
+    plan:
+      - {when: AM, what: "Land, drop the bags at the flat, coffee and a first pastel de nata."}
+      - {when: Aft, what: "Nap, then wander Alfama with no map. Up to the Santa Luzia viewpoint for the first look at the river."}
+    eat:
+      - "Grilled fish at any small tasca in Alfama with a handwritten menu."
+    night:
+      - "Early one. A glass of vinho verde near the flat."
+  - date: 2027-05-02
+    title: "Lisbon · Castle to the river"
+    walk: lisbon-castle-to-river
+    plan:
+      - {when: "Late AM", what: "Dev arrives. Start the walk at the castle once he has dropped his bag."}
+      - {when: Aft, what: "Down through Alfama to Praça do Comércio, then Chiado for the Carmo ruins and a coffee at A Brasileira."}
+    booked:
+      - {time: "20:30", what: "Dinner with fado in Alfama ×4", status: booked, notes: "Made-up booking under Ana's name. Music starts around 21:00."}
+    eat:
+      - "Lunch at Time Out Market: split up, order from different stalls, share."
+    night:
+      - "After dinner, a ginjinha at the counter near Rossio."
+      - "Bairro Alto if anyone has legs left. The streets fill after 23:00."
+  - date: 2027-05-03
+    title: "Sintra day trip"
+    plan:
+      - {when: AM, what: "Train from Rossio. Go straight up to Pena Palace before the crowds."}
+      - {when: Aft, what: "Lunch in the old town, then the gardens and the well at Quinta da Regaleira."}
+    booked:
+      - {time: "10:30", what: "Pena Palace timed entry ×4", status: booked, notes: "Made-up booking. Tickets are on Ben's phone."}
+    eat:
+      - "A travesseiro (almond pastry) in Sintra's old town."
+      - "Easy dinner back in Lisbon near the flat."
+    night:
+      - "Quiet. Cards and a bottle on the terrace."
+    options:
+      - "Skip Regaleira and take the bus on to the coast at Cascais."
+    rain: "Sintra in the fog is still worth it. If it pours, swap this day with tomorrow."
+  - date: 2027-05-04
+    title: "Lisbon · Belém"
+    plan:
+      - {when: AM, what: "Tram or train to Belém. Jerónimos Monastery first, then the walk along the river to the tower."}
+      - {when: Aft, what: "Tile museum for whoever wants it. Everyone else: Chiado shops or a long lunch."}
+    eat:
+      - "Pastéis de Belém, warm, with cinnamon. Queue at the counter or sit in the back rooms."
+      - "Last Lisbon dinner: petiscos (small plates) to share."
+    night:
+      - "Sunset at São Pedro de Alcântara, then Pink Street."
+  - date: 2027-05-05
+    title: "Train to Porto · Ribeira"
+    plan:
+      - {when: AM, what: "Check out and walk down to Santa Apolónia station for the train north."}
+      - {when: Aft, what: "Check in, then down to the Ribeira quay. Cross the lower deck of the bridge and back."}
+    booked:
+      - {time: "10:00", what: "Train Lisbon → Porto, 4 seats", status: booked, notes: "Made-up booking. Seats are together, tickets on Ana's phone."}
+    eat:
+      - "First francesinha. Share one between two: it is a lot of sandwich."
+    night:
+      - "A glass of port on the quay while the bridge lights come on."
+  - date: 2027-05-06
+    title: "Porto · Market to the bridge"
+    walk: porto-market-to-bridge
+    plan:
+      - {when: AM, what: "The walk: Bolhão market, São Bento station, the Clérigos tower and the cathedral."}
+      - {when: Aft, what: "Over the top deck of the bridge to Gaia for the port cellars."}
+    booked:
+      - {time: "16:00", what: "Port cellar tour and tasting in Gaia ×4", status: booked, notes: "Made-up booking. About 90 minutes."}
+    eat:
+      - "Lunch standing up at Bolhão: cheese, ham, olives, a glass of white."
+    night:
+      - "Sunset from Jardim do Morro, then dinner on the Gaia side."
+  - date: 2027-05-07
+    title: "Porto · Free day"
+    plan:
+      - {when: AM, what: "Slow morning. Livraria Lello and the Bolsa Palace for those who want them."}
+      - {when: Aft, what: "Old tram or bus out to Foz, where the river meets the Atlantic. Walk the seafront."}
+    eat:
+      - "Coffee and a pastry at Café Majestic, once, for the room."
+      - "Last dinner together: grilled fish and Douro wine."
+    night:
+      - "Pack first. Then the bars around Galerias de Paris: Friday is the big night, and it starts late."
+    options:
+      - "A full day in the Douro Valley by train instead, for anyone who would rather see vineyards."
+  - date: 2027-05-08
+    title: "Fly home"
+    plan:
+      - {when: AM, what: "Check out by 09:00. Metro or taxi to the airport."}
+    notes:
+      - "Buy tinned sardines and a bottle of port in town, not at the airport."
+
+actions:
+  - {what: "Book the Lisbon → Porto train seats", by: 2027-03-15, owner: ana, status: done}
+  - {what: "Reserve Pena Palace timed entry", by: 2027-04-15, owner: ben, status: done}
+  - {what: "Book the fado dinner for Sunday", by: 2027-04-20, owner: ana, status: done}
+  - {what: "Book the port cellar tour in Gaia", by: 2027-04-20, owner: chloe, status: done}
+  - {what: "Pick a place for the last dinner in Porto", by: 2027-05-01, owner: chloe, status: open}
+  - {what: "Check passport expiry dates", by: 2027-03-01, owner: [ana, ben, chloe, dev], status: open}
+  - {what: "Tell the Lisbon host that Dev arrives a day late", by: 2027-04-25, owner: dev, status: open}
+  - {what: "Download offline maps for Lisbon and Porto", by: 2027-04-29, owner: [ana, ben, chloe, dev], status: open}

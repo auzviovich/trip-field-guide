@@ -1,0 +1,147 @@
+# SAMPLE page settings for the Field Guide. Everything about the travelers and bookings is made up.
+# This file holds only what the page needs on top of trip.yaml, places.yaml and Recommendations.md.
+# Every key is optional: delete one and that part of the page goes away.
+# Full list of keys: skills/trip-field-guide/references/guide-file.md
+
+title: "Portugal 2027"                 # the page heading
+hero: lisbon                           # photo at the top: field-guide/img/lisbon.jpg
+hero_alt: "Lisbon rooftops seen from the Santa Luzia viewpoint"
+hero_line: "May 1–8 · Lisbon, Porto"   # line under the heading
+country: Portugal                      # added to Google Maps searches; also the countdown ("12 days to Portugal")
+storage_prefix: pt27-                  # browser-storage key. Changing it resets ticks and stars on every phone
+me: ana                                # whose copy this is: "Your flights", "Paid by you"
+group_word: Group                      # badge wording: "Group day", "Group AM"
+
+# One block per city key in places.yaml, plus any other key the days below use (here: travel).
+# color: gold | teal | rust | blue | slate.  photo: a file name in field-guide/img, without .jpg
+regions:
+  "PT Lisbon":
+    label: Lisbon
+    color: gold
+    photo: belem
+    nights: "4 nights · May 1–5"       # the part after " · " also labels the weather chart
+    wear: "Light layers and a jacket for the evening. Shoes with grip for steep, polished cobbles."
+    tagline: "Seven hills, one old tram and a custard tart at the end."
+  "PT Porto":
+    label: Porto
+    color: blue
+    photo: porto
+    nights: "3 nights · May 5–8"
+    wear: "A warmer layer and a rain shell: the river is breezy and showers pass through."
+    tagline: "Port cellars on one bank, tiled churches on the other."
+  travel: {label: "Heading home", color: slate}
+
+# One entry per day in trip.yaml.
+# short: the calendar cell.  region: a key of `regions`.  together: all | am | pm | eve | flex | none.
+# notice: what is open or closed that day.  sunset and moon (0–1 lit) are shown as facts.
+# night.score: 1 (nothing open) to 5 (best night).  night.where: the route, with "→" between stops.
+days:
+  2027-05-01: {short: "Land · Alfama", region: "PT Lisbon", sunset: "20:28", moon: 0.19, together: eve,
+               together_note: "Three of us tonight. Dev lands tomorrow morning.", notice: "May 1 is a public holiday: some shops close",
+               night: {score: 2, label: "Early night", where: "Dinner in Alfama → a glass near the flat"}}
+  2027-05-02: {short: "Castle walk", region: "PT Lisbon", sunset: "20:29", moon: 0.11, together: all,
+               together_note: "All four from late morning. Dinner together at 20:30.",
+               night: {score: 4, label: "Fado night", where: "Fado dinner in Alfama → A Ginjinha → Bairro Alto"}}
+  2027-05-03: {short: "Sintra", region: "PT Lisbon", sunset: "20:30", moon: 0.05, together: all,
+               notice: "Many Lisbon museums close on Mondays: a good day to be in Sintra",
+               night: {score: 2, label: "Quiet one", where: "Dinner near the flat → the terrace"}}
+  2027-05-04: {short: "Belém", region: "PT Lisbon", sunset: "20:31", moon: 0.02, together: am,
+               together_note: "Belém together in the morning. The afternoon is free.",
+               night: {score: 4, label: "Last Lisbon night", where: "São Pedro de Alcântara → petiscos → Pink Street"}}
+  2027-05-05: {short: "Train · Porto", region: "PT Porto", sunset: "20:36", moon: 0.0, together: all,
+               together_note: "Leave the flat by 09:15 for the 10:00 train.",
+               night: {score: 3, label: "First Porto evening", where: "Ribeira quay → francesinha → a glass of port"}}
+  2027-05-06: {short: "Porto walk", region: "PT Porto", sunset: "20:37", moon: 0.01, together: all,
+               together_note: "Port tasting in Gaia at 16:00.",
+               night: {score: 3, label: "Sunset in Gaia", where: "Jardim do Morro → dinner in Gaia"}}
+  2027-05-07: {short: "Free · Foz", region: "PT Porto", sunset: "20:38", moon: 0.04, together: flex,
+               together_note: "Do your own thing by day. Last dinner together at 20:00.",
+               night: {score: 5, label: "Last night out", where: "Dinner → Rua da Galeria de Paris"}}
+  2027-05-08: {short: "Fly home", region: travel, together: none, note: "Leave for the airport by 09:00"}
+
+strip:
+  day_title: ["Lisbon · ", "Porto · "]   # dropped from day titles: the section heading already names the city
+
+# The route map. `geo` names an outline file: <trip>/geo/iberia.json, or the one shipped in the skill's scripts/geo/.
+map:
+  geo: iberia
+  box: {west: -10.2, east: -6.2, north: 42.1, south: 37.7}   # the area shown, in degrees
+  aria: "Map of the route from Lisbon to Porto"
+  caption: "The dotted line is the Sintra day trip. Outlines: Natural Earth."
+  stops:                                 # in travel order; numbered 1, 2
+    - {label: Lisbon, sub: "4 nights", lat: 38.722, lon: -9.139, color: gold, dx: 18, dy: 8}
+    - {label: Porto, sub: "3 nights", lat: 41.150, lon: -8.611, color: blue, dx: 18, dy: 0}
+    # dx, dy: label offset in pixels.  anchor: start | end (which side of the dot the label sits)
+  leg_times: ["3 h by train"]            # one per line between stops
+  bends: [0.10]                          # curve of each line, as a share of its length; the sign picks the side
+  spurs:                                 # dotted side trips
+    - {name: "", lat: 38.80, lon: -9.38, from: [38.722, -9.139]}
+    # A spur's name is always drawn to the right of its dot. Sintra is so close to Lisbon that the name
+    # would sit under the Lisbon dot, so it is left empty here and written as a label below instead.
+  towns:                                 # small grey reference dots
+    - {name: Coimbra, lat: 40.21, lon: -8.43}
+    - {name: Évora, lat: 38.57, lon: -7.91}
+  labels:                                # kind: sea | sea-small | area
+    - {text: Atlantic, lat: 40.2, lon: -9.95, kind: sea}
+    - {text: SPAIN, lat: 39.6, lon: -6.75, kind: area}
+    - {text: PORTUGAL, lat: 39.75, lon: -8.0, kind: area}
+    - {text: SINTRA, lat: 38.875, lon: -9.60, kind: area}
+
+route_legs:                              # the list beside the map
+  - {n: "1", color: gold, when: "Sat May 1", title: "Arrive in Lisbon", note: "Four nights in Alfama. Dev joins on Sunday."}
+  - {n: "↔", color: gold, when: "Mon May 3", title: "Lisbon ↔ Sintra", note: "Day trip, about 40 minutes each way by train from Rossio."}
+  - {n: "1→2", color: blue, when: "Wed May 5", title: "Lisbon → Porto", note: "About 3 hours by train from Santa Apolónia to Campanhã."}
+  - {n: "2", color: blue, when: "Sat May 8", title: "Fly home from Porto", note: "No need to go back to Lisbon."}
+
+# "What things cost" tiles. The rate comes from trip.yaml `fx` (or rates.yaml).
+costs:
+  currency: EUR
+  items:
+    - {amount: 1.5, label: "an espresso at the bar"}
+    - {amount: 4, label: "a coffee and a pastel de nata"}
+    - {amount: 12, label: "lunch, dish of the day"}
+    - {amount: 30, label: "dinner with wine, mid-range"}
+    - {amount: 20, label: "a port cellar tour"}
+    - {amount: 2, label: "a metro ride"}
+  rule: "Quick rule: add a tenth."
+
+weather_note: "Illustrative sample values, close to typical early-May averages. They are not a forecast or a measured record. The pale bar is the coldest night to the warmest day."
+
+packing:                                 # grouped tick lists
+  - group: "Documents"
+    items: ["Passport", "Two cards, kept apart", "Train and palace tickets saved offline"]
+  - group: "Clothes"
+    items: ["Shoes with grip for cobbles", "Light jacket for the evening", "Rain shell (Porto)", "One smarter outfit for the fado dinner", "Sunglasses and a hat"]
+  - group: "Small things"
+    items: ["Plug adapter (type C or F)", "Power bank", "Refillable water bottle", "Tote bag for the market"]
+
+people:                                  # one line per traveler id, for the "Who is coming" fold
+  ana: "Booked the flats and the train."
+  ben: "In charge of Sintra and the tickets."
+  chloe: "Picked the port cellar. Chooses the last dinner."
+  dev: "Lands a day after everyone else, on Sunday morning."
+
+ledger:                                  # Money tab of the private copy: wording for the bookings.yaml `pending` list
+  pending_title: "Booked by one of us, not split yet"
+  pending_note: "The tasting is paid at the cellar door."
+
+family:                                  # the group copy (--audience family)
+  hero_line: "May 1–8 · Lisbon, then Porto"
+
+# The public sample copy (--audience demo). A real trip would also set `replace`, `drop` and `never` here
+# to rename people and keep private words off the page. This trip is invented, so it needs none.
+demo:
+  title: "Portugal 2027"
+  page_title: "Portugal 2027: a sample Field Guide"
+  hero_line: "Eight days · Lisbon and Porto"
+  note: "**Sample page.** The trip, the travelers and the bookings are made up. The places are real."
+  settle:
+    - "On a real trip this tab keeps who paid for what and works out who owes who. Try it with the sample costs below: add one, remove one, change who it is split between."
+  sample_expenses:                       # the try-it list on the demo Money tab. cur must have a rate (EUR here) or be USD
+    - {what: "Groceries for the flat", amt: 46, cur: EUR, who: ana, split: [ana, ben, chloe], date: "2027-05-01"}
+    - {what: "Fado dinner", amt: 180, cur: EUR, who: ben, split: [ana, ben, chloe, dev], date: "2027-05-02"}
+    - {what: "Pena Palace tickets, paid online", amt: 88, cur: USD, who: ben, split: [ana, ben, chloe, dev], date: "2027-05-03"}
+    - {what: "Taxi back from Belém", amt: 14, cur: EUR, who: dev, split: [chloe, dev], date: "2027-05-04"}
+    - {what: "Train snacks", amt: 18, cur: EUR, who: chloe, split: [ana, ben, chloe, dev], date: "2027-05-05"}
+    - {what: "Port tasting", amt: 110, cur: USD, who: chloe, split: [ana, ben, chloe, dev], date: "2027-05-06"}
+  no_map_stays: [lisbon, porto]          # stay ids with made-up names: no "Open in Maps" link in the demo

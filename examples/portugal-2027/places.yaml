@@ -1,0 +1,333 @@
+# SAMPLE. Real, well-known places with rough coordinates and rough price ranges.
+# Prices and opening days change: check before you go. No opening hours are listed on purpose.
+# pri: red (must) | yellow (good) | green (if there is time).  pick: true adds the "Top pick" badge.
+
+map: {title: "Portugal 2027", center: [39.9, -8.9], zoom: 7}
+
+cities:
+  - {key: "PT Lisbon", label: Lisbon, flag: PT, center: [38.7139, -9.1394], list: "Lisbon"}
+  - {key: "PT Porto", label: Porto, flag: PT, center: [41.1456, -8.6105], list: "Porto"}
+
+places:
+  # ---------- Lisbon ----------
+  - city: "PT Lisbon"
+    name: "Castelo de São Jorge"
+    cat: "History & Culture"
+    pri: red
+    desc: "The hilltop castle the Moors held until 1147. Come for the walls and the widest view of the city, not for the rooms: there is little inside. Go early or late to miss the tour groups."
+    local: "€15–20"
+    lat: 38.7139
+    lon: -9.1335
+  - city: "PT Lisbon"
+    name: "Miradouro de Santa Luzia"
+    cat: "Landmark"
+    pri: red
+    pick: true
+    desc: "A tiled terrace over the roofs of Alfama and the river. Free and always open. The Portas do Sol viewpoint is a minute further up the hill."
+    local: "Free"
+    lat: 38.7117
+    lon: -9.1300
+  - city: "PT Lisbon"
+    name: "Mosteiro dos Jerónimos"
+    cat: "History & Culture"
+    pri: red
+    pick: true
+    desc: "The monastery built on spice-trade money in the early 1500s. The two-storey cloister is the reason to pay. Vasco da Gama's tomb is in the church, which is free to enter."
+    local: "€15–20"
+    lat: 38.6979
+    lon: -9.2068
+  - city: "PT Lisbon"
+    name: "Torre de Belém"
+    cat: "History & Culture"
+    pri: yellow
+    desc: "The small river fort that every ship passed on its way out. The outside is the best part. The inside is cramped, with a long queue for a narrow stair."
+    local: "€10–15"
+    lat: 38.6916
+    lon: -9.2160
+  - city: "PT Lisbon"
+    name: "Pastéis de Belém"
+    cat: "Food & Drink"
+    pri: red
+    pick: true
+    desc: "The bakery that has sold custard tarts from the monastery's recipe since 1837. The street queue is for takeaway. Walk past it into the back rooms and sit down."
+    local: "€2–5"
+    lat: 38.6975
+    lon: -9.2032
+  - city: "PT Lisbon"
+    name: "Time Out Market"
+    cat: "Food & Drink"
+    pri: yellow
+    desc: "A food hall in the old Ribeira market with stalls from well-known Lisbon kitchens. Loud, busy and pricier than a tasca. Good when four people want four different things."
+    local: "€10–20"
+    lat: 38.7069
+    lon: -9.1459
+  - city: "PT Lisbon"
+    name: "A Brasileira"
+    cat: "Food & Drink"
+    pri: green
+    desc: "A Chiado café open since 1905, with a bronze of the poet Fernando Pessoa at a table outside. Stand at the bar for a coffee. It costs less than sitting on the terrace."
+    local: "€2–8"
+    lat: 38.7107
+    lon: -9.1421
+  - city: "PT Lisbon"
+    name: "Praça do Comércio"
+    cat: "Landmark"
+    pri: yellow
+    desc: "The great riverside square laid out after the 1755 earthquake, where the royal palace stood. Walk through the arch onto Rua Augusta, or down the steps to the water."
+    local: "Free"
+    lat: 38.7075
+    lon: -9.1364
+  - city: "PT Lisbon"
+    name: "Convento do Carmo"
+    cat: "History & Culture"
+    pri: yellow
+    desc: "A Gothic church left roofless by the 1755 earthquake and kept that way. The open nave under the sky explains the earthquake better than any museum panel."
+    local: "€5–10"
+    lat: 38.7121
+    lon: -9.1406
+  - city: "PT Lisbon"
+    name: "Museu Nacional do Azulejo"
+    cat: "History & Culture"
+    pri: yellow
+    desc: "Five centuries of Portuguese tiles in a former convent. Do not miss the long panel of Lisbon as it looked before the earthquake. It is out of the centre: take a bus or a taxi."
+    local: "€8–12"
+    lat: 38.7249
+    lon: -9.1136
+  - city: "PT Lisbon"
+    name: "Tram 28"
+    cat: "Activities"
+    pri: green
+    desc: "The old yellow tram that climbs through Graça and Alfama. Ride it early in the morning from the Martim Moniz end. By midday it is packed, and pickpockets work it."
+    local: "€3–4"
+    lat: 38.7155
+    lon: -9.1358
+  - city: "PT Lisbon"
+    name: "A Ginjinha"
+    cat: "Nightlife & Bars"
+    pri: red
+    pick: true
+    desc: "A one-room counter by Rossio that has poured sour-cherry liqueur since 1840. Order it with or without the cherry and drink it on the pavement like everyone else."
+    local: "€1–3"
+    lat: 38.7147
+    lon: -9.1385
+  - city: "PT Lisbon"
+    name: "Pink Street"
+    cat: "Nightlife & Bars"
+    pri: yellow
+    desc: "Rua Nova do Carvalho, the pink-painted street of bars in Cais do Sodré. Empty at 22:00 and full at 01:00. Fun for one drink, loud for more."
+    local: "€5–12 a drink"
+    lat: 38.7066
+    lon: -9.1437
+  - city: "PT Lisbon"
+    name: "Miradouro de São Pedro de Alcântara"
+    cat: "Landmark"
+    pri: yellow
+    desc: "A garden terrace on the edge of Bairro Alto that faces the castle. A kiosk sells drinks. The best place to start an evening before the bars up the hill fill."
+    local: "Free"
+    lat: 38.7153
+    lon: -9.1442
+  - city: "PT Lisbon"
+    name: "Palácio Nacional da Pena"
+    cat: "Day Trip"
+    pri: red
+    far: true
+    desc: "The red and yellow hilltop palace above Sintra, a 19th-century royal fantasy. Book a timed entry ahead. The terraces and the park are better than the rooms."
+    local: "€10–20"
+    lat: 38.7876
+    lon: -9.3906
+
+  # ---------- Porto ----------
+  - city: "PT Porto"
+    name: "Ponte Dom Luís I"
+    cat: "Landmark"
+    pri: red
+    pick: true
+    desc: "The two-deck iron bridge over the Douro, opened in 1886. Walk the top deck beside the metro for the view, and come back on the lower deck."
+    local: "Free"
+    lat: 41.1400
+    lon: -8.6094
+  - city: "PT Porto"
+    name: "Cais da Ribeira"
+    cat: "Neighborhoods"
+    pri: red
+    desc: "The old quay, with tall narrow houses and washing on the balconies. The restaurants facing the water charge for the view. Eat one street back."
+    local: "Free"
+    lat: 41.1407
+    lon: -8.6130
+  - city: "PT Porto"
+    name: "Estação de São Bento"
+    cat: "Landmark"
+    pri: red
+    desc: "A working railway station with a hall covered in about 20,000 blue and white tiles of Portuguese history. Free. Five minutes is enough, and worth it."
+    local: "Free"
+    lat: 41.1456
+    lon: -8.6105
+  - city: "PT Porto"
+    name: "Mercado do Bolhão"
+    cat: "Food & Drink"
+    pri: red
+    pick: true
+    desc: "The city's historic market hall, reopened in 2022 after a long restoration. Stalls sell cheese, cured ham, tinned fish and wine by the glass. Graze your way around for lunch."
+    local: "€5–15"
+    lat: 41.1494
+    lon: -8.6071
+  - city: "PT Porto"
+    name: "Café Santiago"
+    cat: "Food & Drink"
+    pri: yellow
+    desc: "A plain, busy café known for the francesinha, Porto's sandwich of meats under melted cheese and a beer-and-tomato sauce. Expect a queue at meal times. One feeds two modest eaters."
+    local: "€10–15"
+    lat: 41.1467
+    lon: -8.6040
+  - city: "PT Porto"
+    name: "Café Majestic"
+    cat: "Food & Drink"
+    pri: green
+    desc: "A Belle Époque café from 1921 with mirrors, carved wood and waiters in white jackets. You pay for the room, not the coffee. Go once, mid-afternoon."
+    local: "€6–15"
+    lat: 41.1470
+    lon: -8.6066
+  - city: "PT Porto"
+    name: "Livraria Lello"
+    cat: "History & Culture"
+    pri: yellow
+    desc: "A 1906 bookshop with a curving red staircase and a stained-glass ceiling. Entry is by paid ticket, which counts toward a book. Crowded all day: book the first slot or skip it."
+    local: "€10–16"
+    lat: 41.1468
+    lon: -8.6148
+  - city: "PT Porto"
+    name: "Torre dos Clérigos"
+    cat: "History & Culture"
+    pri: yellow
+    desc: "The baroque bell tower that marks the skyline. About 225 narrow steps lead to a view over the whole old town. Not for anyone who dislikes tight stairs."
+    local: "€8–10"
+    lat: 41.1458
+    lon: -8.6146
+  - city: "PT Porto"
+    name: "Sé do Porto"
+    cat: "History & Culture"
+    pri: yellow
+    desc: "The fortress-like cathedral on the hill above the river. The church is free. The small fee for the cloister buys walls of blue tiles and a quiet terrace."
+    local: "€3–5"
+    lat: 41.1428
+    lon: -8.6112
+  - city: "PT Porto"
+    name: "Palácio da Bolsa"
+    cat: "History & Culture"
+    pri: green
+    desc: "The 19th-century stock exchange, seen by guided tour only. It builds up to the Arab Room, a gilded hall modelled on the Alhambra. Reserve a tour time when you arrive in town."
+    local: "€12–15"
+    lat: 41.1414
+    lon: -8.6157
+  - city: "PT Porto"
+    name: "Capela das Almas"
+    cat: "Landmark"
+    pri: green
+    desc: "A small chapel on the main shopping street, covered outside in blue and white tile scenes. A two-minute stop on the way to the market."
+    local: "Free"
+    lat: 41.1497
+    lon: -8.6058
+  - city: "PT Porto"
+    name: "Port lodges of Vila Nova de Gaia"
+    cat: "Activities"
+    pri: red
+    pick: true
+    desc: "The cellars across the river where port is aged. Most of the big houses run tours that end in a tasting. Book one, then try a second house by the glass."
+    local: "€15–30"
+    lat: 41.1372
+    lon: -8.6145
+  - city: "PT Porto"
+    name: "Jardim do Morro"
+    cat: "Nightlife & Bars"
+    pri: red
+    desc: "A sloping lawn at the Gaia end of the bridge's top deck. Half the city comes here for sunset, with buskers and drinks from the kiosk. Bring a layer: it gets windy."
+    local: "Free"
+    lat: 41.1375
+    lon: -8.6090
+  - city: "PT Porto"
+    name: "Rua da Galeria de Paris"
+    cat: "Nightlife & Bars"
+    pri: yellow
+    desc: "The street, with its neighbour Rua Cândido dos Reis, where Porto goes out. Bars stand door to door and the crowd spills outside. Quiet before 23:00."
+    local: "€4–10 a drink"
+    lat: 41.1476
+    lon: -8.6145
+
+walks:
+  - id: lisbon-castle-to-river
+    city: "PT Lisbon"
+    title: "From the castle down to the river"   # no colon in a walk title: the day link shows only the text before one
+    best_time: "Late morning, so that lunch falls near Praça do Comércio. It is downhill almost all the way."
+    summary: "The old city in one line: the Moorish hilltop, the lanes of Alfama that survived the 1755 earthquake, and the straight streets of the Baixa that were built after it."
+    stops:
+      - name: "Castelo de São Jorge"
+        note: "Start at the top. Walk the ramparts and find the river, the bridge and the Baixa grid below: it is the whole walk seen from above."
+        lat: 38.7139
+        lon: -9.1335
+      - name: "Miradouro de Santa Luzia"
+        note: "A tiled terrace over Alfama's roofs. The tile panels on the church wall show the square by the river before the earthquake."
+        lat: 38.7117
+        lon: -9.1300
+      - name: "Sé de Lisboa"
+        note: "The cathedral, begun soon after the city was taken in 1147 and built like a fort. Tram 28 squeezes past the front door."
+        lat: 38.7098
+        lon: -9.1326
+      - name: "Praça do Comércio"
+        note: "The royal palace stood here until the earthquake and the wave that followed. Stand in the middle and look back through the arch."
+        lat: 38.7075
+        lon: -9.1364
+      - name: "Arco da Rua Augusta"
+        note: "Go under the arch and up the pedestrian street. Every block of the Baixa was planned at once after 1755, on a grid, to a standard design."
+        lat: 38.7084
+        lon: -9.1368
+      - name: "Elevador de Santa Justa"
+        note: "An iron lift from 1902 that joins the low town to the Carmo hill. The queue is long. Look at it from below, and reach the top later on foot through Chiado."
+        lat: 38.7121
+        lon: -9.1394
+      - name: "Rossio"
+        note: "The city's main square, with wave-patterned paving and the national theatre at the far end. The horseshoe doors on the left belong to the station for Sintra."
+        lat: 38.7139
+        lon: -9.1394
+      - name: "A Ginjinha"
+        note: "End at the counter with a small glass of sour-cherry liqueur. That is the finish line."
+        lat: 38.7147
+        lon: -9.1385
+
+  - id: porto-market-to-bridge
+    city: "PT Porto"
+    title: "From the market to the bridge"
+    best_time: "Start mid-morning while the market is busy and end across the river in the late afternoon."
+    summary: "Downhill through the centre: the market, the grand avenue, two tile-covered landmarks, the cathedral, and then over the top deck of the bridge to the viewpoint in Gaia."
+    stops:
+      - name: "Mercado do Bolhão"
+        note: "Start with coffee and a look around the stalls. Buy something to eat later: cheese, bread, a tin of sardines."
+        lat: 41.1494
+        lon: -8.6071
+      - name: "Avenida dos Aliados"
+        note: "The city's grand avenue, lined with banks and hotels from the early 1900s, with the city hall and its clock tower at the top."
+        lat: 41.1487
+        lon: -8.6108
+      - name: "Livraria Lello"
+        note: "The bookshop with the famous staircase. Go in with a ticket, or just look at the front and carry on."
+        lat: 41.1468
+        lon: -8.6148
+      - name: "Torre dos Clérigos"
+        note: "The bell tower you have been seeing over the roofs all morning. Climb it now if the queue is short."
+        lat: 41.1458
+        lon: -8.6146
+      - name: "Estação de São Bento"
+        note: "Step into the station hall and look up. The blue panels show battles and royal entries, and the coloured band above them tells the history of transport."
+        lat: 41.1456
+        lon: -8.6105
+      - name: "Sé do Porto"
+        note: "The cathedral and its wide terrace. From the edge you can see the roofs falling away to the river and the lodges on the far bank."
+        lat: 41.1428
+        lon: -8.6112
+      - name: "Ponte Dom Luís I, top deck"
+        note: "Walk across beside the metro tracks. Keep to the side walkway, and stop in the middle for the view down the river."
+        lat: 41.1400
+        lon: -8.6094
+      - name: "Jardim do Morro"
+        note: "The lawn at the far end. Sit down: the old town is laid out in front of you, and the port lodges are a short walk down the hill."
+        lat: 41.1375
+        lon: -8.6090

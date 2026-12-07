@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# built pages (rebuild them with the script)
+examples/*/field-guide/index.html
+examples/*/field-guide-family/
+examples/*/field-guide-demo/

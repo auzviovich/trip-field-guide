@@ -1,0 +1,8 @@
+{
+  "name": "trip-field-guide",
+  "version": "1.0.0",
+  "description": "Turn a trip's plan files into one phone-first page: itinerary, walking routes, places, bookings and a shared-costs splitter.",
+  "author": {"name": "Alex Zviovich"},
+  "license": "MIT",
+  "skills": "./skills/"
+}
